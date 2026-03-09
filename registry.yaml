@@ -1,4 +1,15 @@
 # yaml-language-server: $schema=./.github/registry_schema.json
+- title: CV / Resume Analyzer
+  description: Build a production-ready CV analyzer that extracts structured candidate
+    data, scores applicants against job descriptions, and generates tailored interview
+    questions — ready to integrate into any HR or ATS system.
+  path: capabilities/cv_analyzer/guide.ipynb
+  authors:
+  - Anthropic
+  date: '2026-03-09'
+  categories:
+  - Tool Use
+  - Responses
 - title: Giving Claude a crop tool for better image analysis
   description: Give Claude a crop tool to zoom into image regions for detailed analysis
     of charts, documents, and diagrams.
